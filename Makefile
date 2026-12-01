@@ -1,5 +1,5 @@
 CC     ?= cc
-CFLAGS ?= -O2 -std=c11 -Wall -Wextra -Wpedantic
+CFLAGS ?= -O2 -std=c99 -Wall -Wextra -Wpedantic
 AR     ?= ar
 PREFIX ?= /usr/local
 
